@@ -52,6 +52,14 @@ Promotion takes XP, accuracy over time, shifts at your rank and a certification 
 
 Scores are recomputed on the server from the player's decisions, never taken from the browser, and every result is signed with Ed25519 so a trainer can verify it. Trainers can issue official L1 or L2 assessments with a server-held clock and one submission per invite.
 
+## Latest updates (December 2026)
+
+- **Red team mode: Black Mirror.** Pick a side at the start. Next to the blue-team SOC there is now an offensive studio with typed attack-box and target shells, against fictional clients in lab address ranges.
+- **36 practice cases and 6 learning paths** on the website, each case on the game's own engine.
+- **Accounts across devices.** Sign in with e-mail, GitHub or Google, or join a class with a teacher's code; progress made as a guest comes along.
+- **Phone-ready.** Every page is checked at 390 x 844 and 1366 x 768, with touch targets of at least 44 px.
+- **Tested like a product.** Every release goes through more than 5,000 unit tests and about 120 end-to-end browser specs, plus repeated play-through audits of every rank, and a deploy refuses a build that fails them.
+
 ## Tech
 
 TypeScript, Vite, Three.js (3D office and characters), a custom KQL/SPL interpreter, Supabase (accounts and a Deno edge function for scoring), Vercel. Tested with Vitest and Playwright, including accessibility checks with axe.
