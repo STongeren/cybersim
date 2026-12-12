@@ -58,7 +58,7 @@ Scores are recomputed on the server from the player's decisions, never taken fro
 - **36 practice cases and 6 learning paths** on the website, each case on the game's own engine.
 - **Accounts across devices.** Sign in with e-mail, GitHub or Google, or join a class with a teacher's code; progress made as a guest comes along.
 - **Phone-ready.** Every page is checked at 390 x 844 and 1366 x 768, with touch targets of at least 44 px.
-- **Tested like a product.** Every release goes through more than 5,000 unit tests and about 120 end-to-end browser specs, plus repeated play-through audits of every rank, and a deploy refuses a build that fails them.
+- **Tested like a product.** Every release goes through more than 5,000 unit tests and about 120 end-to-end browser specs, plus repeated play-through audits of every rank.
 
 ## Tech
 
